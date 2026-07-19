@@ -1,0 +1,6 @@
+{
+  "name": "Veritrail",
+  "description": "Governed AI agents that perform accounting and internal audit work.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
